@@ -19,7 +19,7 @@ bool recursion_search(const int arr[],int size,int a){
         recursion_search(new_arr,new_arr_size,a);
     }
 
-    else if(arr[middle]>a){
+    else if(arr[middle]<a){
         //search right half
         int new_arr[middle];
         for(int i=0; i<size/2;i++){
